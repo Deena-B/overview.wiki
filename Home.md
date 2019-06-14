@@ -1,24 +1,25 @@
-# Welcome to DCL's Overview Wiki Home Page!
+# Welcome to DCL's Wiki Home Page!
 
 
 
 ## The DeepCellLineage (DCL) overview wiki includes
 
 1. Tutorials
-   - step-by-step instructions on how to do things that others in the DCL group have done, e.g.: 
+   - Step-by-step instructions on how to do things that others in the DCL group have done, e.g.: 
      - set up a gatk environment
      - obtaining & processing data
-   - list of all tutorials: tutlist.md  
-   - folder that holds tutorials: tut/
-2. Science & AI
-   - background information that is relevant to the project e.g.:
+   - Folder that holds tutorials (tut/)
+   - List of all tutorials (tutlist.md) 
+
+2. Background
+   - Information that is relevant to the project e.g.:
      - presentation slides that summarize scientific or AI concepts
-   -  list of all background info: scailist.md
-   -  folder that holds tutorials: scai/
-3. Glossary
-   - a list of terms we use to communicate
-   - links to - and short descriptions of - journal articles & code repos (longer explainations in scai)
-   - list of all terms: glos.md
+     - glossary (glos.md)
+         - links to - and short descriptions of - journal articles & code repos
+   -  Folder that holds background info (bkgd/)
+   -  List of all background info (bkgdlist.md)
+
+
 
 ## Want to contribute to the wiki?
 
