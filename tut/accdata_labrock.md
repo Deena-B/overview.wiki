@@ -5,7 +5,7 @@
 
 In the paper "Profiling human breast epithelial cells using single cell RNA sequencing identifies cell diversity", Nguyen et al., Nature Comms, 2018, the authors have a section that says:
 
-    **Data availability**. The authors declare that all data supporting the findings of this study are available within the article and its supplementary information files or from the corresponding author upon reasonable request. All RNAseq data quantified data matrices along with their associated meta data have been deposited in the GEO database under accession code GSE113197.
+"**Data availability**. The authors declare that all data supporting the findings of this study are available within the article and its supplementary information files or from the corresponding author upon reasonable request. All RNAseq data quantified data matrices along with their associated meta data have been deposited in the GEO database under accession code GSE113197."
 
 ## Gene Expression Omnibus (GEO)
 
