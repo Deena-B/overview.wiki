@@ -73,6 +73,15 @@
 
 # How to fill in your info
 
+**Name and LI link**
+- Please at least write a first name or nicname for us to call you by
+  - Please add phonetic instructions or 'sounds like' to help everyone pronounce your name correctly
+- We recommend adding your last name 
+  - Last names help differentiate people
+- We recommend including a link to your linkedin profile 
+  - LI profiles can let team members connect on a broader platform and help each other find jobs
+- Neither last name or LI link are mandatory  
+
 **Title**
 - Your current work title or a title you aspire to hold in the near future
 
