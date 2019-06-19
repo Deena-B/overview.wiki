@@ -1,6 +1,6 @@
 # Welcome to DCL's Wiki Home Page!
 
-
+We're glad you found us.
 
 ## The DeepCellLineage (DCL) overview wiki includes
 
@@ -18,6 +18,8 @@
          - Links to - and short descriptions of - journal articles & code repos
    -  Folder that holds background info (bkgd/)
    -  List of all background info ([bkgdlist.md](https://github.com/deepcelllineage/overview/wiki/bkgdlist))
+
+3. Contributors ([contributors.md](https://github.com/deepcelllineage/overview/wiki/contributors))
 
 
 
