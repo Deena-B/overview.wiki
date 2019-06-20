@@ -23,9 +23,9 @@
   - I want to:
   - Commitment:
 - Sasha (Yating) Sheng [LinkedIn](https://www.linkedin.com/in/sasha-sheng-20998435/)
-  - Title:  
+  - Title: Software Engineer
   - Experience: 
-  - I want to:
+  - I want to: 
   - Commitment:
 
 
