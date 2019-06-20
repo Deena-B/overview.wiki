@@ -1,7 +1,6 @@
-# Get some flu data to play with
 ### Goal: download some representative fasta files. 
 
-Go here [fludb](https://www.fludb.org/brc/influenza_sequence_search_segment_display.spg?method=ShowCleanSearch&decorator=influenza)
+Follow this link to [fludb](https://www.fludb.org/brc/influenza_sequence_search_segment_display.spg?method=ShowCleanSearch&decorator=influenza)
 
 ### Fill out the form like this
 
