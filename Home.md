@@ -16,8 +16,9 @@ We're glad you found us.
      - Presentation slides that summarize scientific or AI concepts
      - Glossary ([glos.md](https://github.com/deepcelllineage/overview/wiki/glos))
          - Links to - and short descriptions of - journal articles & code repos
+         - Words or phrases commonly used by DCL and short definitions
    -  Folder that holds background info (bkgd/)
-   -  List of all background info ([bkgdlist.md](https://github.com/deepcelllineage/overview/wiki/bkgdlist))
+   -  List of all background info made by the DCL group (e.g. presentation slides) ([bkgdlist.md](https://github.com/deepcelllineage/overview/wiki/bkgdlist))
 
 3. Contributors ([contributors.md](https://github.com/deepcelllineage/overview/wiki/contributors))
 
