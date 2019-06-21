@@ -53,8 +53,8 @@ Description of code
 
 ```
 ./gatk FastaAlternateReferenceMaker \
-    -O <path/to/output-file.fa>
-    -R <path/to/ref-file.fasta>
+    -O <path/to/output-file.fa> \
+    -R <path/to/ref-file.fasta> \
     -V <path/to/file.vcf>
 ```
 
