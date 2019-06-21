@@ -10,7 +10,8 @@
 
 ## GATK
 1. Install gatk ([install_gatk.md](https://github.com/deepcelllineage/overview/wiki/install_gatk))
-2. vcf to fasta ([vcf2fasta.md](https://github.com/deepcelllineage/overview/wiki/vcf2fasta))
+2. fastq to vcf ([fastq2vcf.md](https://github.com/deepcelllineage/overview/wiki/fastq2vcf))
+3. vcf to fasta ([vcf2fasta.md](https://github.com/deepcelllineage/overview/wiki/vcf2fasta))
 
 
 ## Machine Learning
