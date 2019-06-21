@@ -1,18 +1,39 @@
 
-
-
 # Glossary of DCL terms, papers, and packages
 
 
+## Lawson & Kessenbrock (LaBrock) papers
+
+1. Nguyen et al., Nature Communications, 2018. "Profiling human breast epithelial cells using single cell RNA sequencing identifies cell diversity" [paper](https://sci-hub.tw/10.1038/s41467-018-04334-1)
 
 
+## Mitochondrial Lineage papers
 
+1. Xu et al., eLife, 2019. ([Howard Chang Lab, Stanford](https://changlab.stanford.edu/)) "Single-cell lineage tracing by endogenous mutations enriched in transposase accessible mitochondrial DNA." [paper](https://elifesciences.org/articles/45105)
+2. Ludwig et al., Cell, 2019. ([Vijay Sankaran Lab](https://www.bloodgenes.org/) & [Aviv Regev Lab](https://www.broadinstitute.org/regev-lab)) "Lineage Tracing in Humans Enabled by Mitochondrial Mutations and Single-Cell Genomics." [paper](https://sci-hub.tw/10.1016/j.cell.2019.01.022) 
+
+
+## 2vec papers & code
+
+1. BioVec, ProtVec, GeneVec
+   - Asgari & Mofrad, PlosOne, 2015. "Continuous Distributed Representation of Biological Sequences for Deep Proteomics and Genomics" [paper](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0141287)
+     - [github](https://github.com/kyu999/biovec)
+2. dna2vec
+   - Patrick Ng, arXiv, 2017. "dna2vec: Consistent vector representations of variable-length k-mers" [paper](https://arxiv.org/abs/1701.06279)
+     - [github](https://github.com/pnpnpn/dna2vec)
+3. gene2vec
+   - Jingcheng Du et al., BMC Genomics, 2019. (Zhongming Zhao & Degui Zhi, U of Texas, Houston) "Gene2vec: distributed representation of genes based on co-expression" [paper](https://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-018-5370-x)
+     - [github](https://github.com/jingcheng-du/Gene2vec)
+
+## Protein Folding
+
+1. Evans et al., CASP13, 2018. (Andrew Senior) AlphaFold (DeepMind) [abstract](https://deepmind.com/blog/alphafold/)
 
 
 ## Hierarchical representation models
 
 Poincare Embeddings 
-- PyTorch implementation of the NIPS-17 paper by facebookresearch ["Poincaré Embeddings for Learning Hierarchical Representations"](https://github.com/facebookresearch/poincare-embeddings)
+1. PyTorch implementation of the NIPS-17 paper by facebookresearch "Poincaré Embeddings for Learning Hierarchical Representations" [github](https://github.com/facebookresearch/poincare-embeddings)
 
 
 
