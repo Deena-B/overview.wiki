@@ -4,6 +4,13 @@
 Below is a bash script with some differences from the one that Kerrigan Blake (PhD student, Lawson Lab) used in early 2018(?) to process data for a project of her's. The differences include (1) a reduction in the quality score cut-off, from 40 to 20 and (2) removing the panel of normals variant call file.
 
 
+## Output
+
+You can view, download, and inspect the 10 sets of files that were generated using this script from [Google Drive](https://drive.google.com/drive/folders/1umkYwhqOr6kp-nZyNr2WIp_S5ZLRU-NW?usp=sharing).
+
+
+## Bash Script
+
 ```
 #!/bin/bash
 #$ -N gatk4c1_nguyen_nc_2018
