@@ -6,7 +6,7 @@ Below is a bash script with some differences from the one that Kerrigan Blake (P
 
 ## Output
 
-You can view, download, and inspect the 10 sets of files that were generated using this script from [Google Drive](https://drive.google.com/drive/folders/1umkYwhqOr6kp-nZyNr2WIp_S5ZLRU-NW?usp=sharing).
+You can view, download, and inspect 4 sets of files that were generated using this script from [Google Drive](https://drive.google.com/drive/folders/1umkYwhqOr6kp-nZyNr2WIp_S5ZLRU-NW?usp=sharing).
 
 
 ## Bash Script
