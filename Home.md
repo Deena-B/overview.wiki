@@ -13,12 +13,14 @@ We're glad you found us.
 
 2. Background
    - Information that is relevant to the project e.g.:
-     - Presentation slides that summarize scientific or AI concepts
+     - Presentation slides that summarize scientific or AI concepts ([slides.md](https://github.com/deepcelllineage/overview/wiki/slides))
      - Glossary ([glos.md](https://github.com/deepcelllineage/overview/wiki/glos))
-         - Links to - and short descriptions of - journal articles & code repos
-         - Words or phrases commonly used by DCL and short definitions
+       - Links to - and short descriptions of - journal articles & code repos
+       - Words or phrases commonly used by DCL and short definitions
+       - Links to podcasts, meetups, slack groups, blogs, etc
+     - Mantras ([mantras.md](https://github.com/deepcelllineage/overview/wiki/mantras))
+       - Useful phrases for productivity
    -  Folder that holds background info (bkgd/)
-   -  List of all background info made by the DCL group (e.g. presentation slides) ([bkgdlist.md](https://github.com/deepcelllineage/overview/wiki/bkgdlist))
 
 3. Contributors ([contributors.md](https://github.com/deepcelllineage/overview/wiki/contributors))
 
