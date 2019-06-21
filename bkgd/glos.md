@@ -1,5 +1,11 @@
 
-# Glossary of DCL terms, papers, and packages
+# Glossary of DCL related terms
+
+## Includes
+- Links to - and short descriptions of - journal articles & code repos
+- Words or phrases commonly used by DCL and short definitions
+- Links to podcasts, meetups, slack groups, blogs, etc
+- Abbreviations
 
 
 ## Lawson & Kessenbrock (LaBrock) papers
@@ -12,6 +18,12 @@
 1. Xu et al., eLife, 2019. ([Howard Chang Lab](https://changlab.stanford.edu/), Stanford) "Single-cell lineage tracing by endogenous mutations enriched in transposase accessible mitochondrial DNA." [paper](https://elifesciences.org/articles/45105)
 2. Ludwig et al., Cell, 2019. ([Vijay Sankaran Lab](https://www.bloodgenes.org/) & [Aviv Regev Lab](https://www.broadinstitute.org/regev-lab), Broad Institute) "Lineage Tracing in Humans Enabled by Mitochondrial Mutations and Single-Cell Genomics." [paper](https://sci-hub.tw/10.1016/j.cell.2019.01.022) 
 
+## Relevant repos of DCL contributors & friends
+
+1. sergeman
+   - [fastai-genomic](https://github.com/sergeman/fastai-genomic)
+2. kheyer
+   - [Genomic-ULMFiT](https://github.com/kheyer/Genomic-ULMFiT)
 
 ## 2vec papers & code
 
