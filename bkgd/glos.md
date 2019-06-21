@@ -9,8 +9,8 @@
 
 ## Mitochondrial Lineage papers
 
-1. Xu et al., eLife, 2019. ([Howard Chang Lab, Stanford](https://changlab.stanford.edu/)) "Single-cell lineage tracing by endogenous mutations enriched in transposase accessible mitochondrial DNA." [paper](https://elifesciences.org/articles/45105)
-2. Ludwig et al., Cell, 2019. ([Vijay Sankaran Lab](https://www.bloodgenes.org/) & [Aviv Regev Lab](https://www.broadinstitute.org/regev-lab)) "Lineage Tracing in Humans Enabled by Mitochondrial Mutations and Single-Cell Genomics." [paper](https://sci-hub.tw/10.1016/j.cell.2019.01.022) 
+1. Xu et al., eLife, 2019. ([Howard Chang Lab](https://changlab.stanford.edu/), Stanford) "Single-cell lineage tracing by endogenous mutations enriched in transposase accessible mitochondrial DNA." [paper](https://elifesciences.org/articles/45105)
+2. Ludwig et al., Cell, 2019. ([Vijay Sankaran Lab](https://www.bloodgenes.org/) & [Aviv Regev Lab](https://www.broadinstitute.org/regev-lab), Broad Institute) "Lineage Tracing in Humans Enabled by Mitochondrial Mutations and Single-Cell Genomics." [paper](https://sci-hub.tw/10.1016/j.cell.2019.01.022) 
 
 
 ## 2vec papers & code
