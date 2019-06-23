@@ -70,4 +70,12 @@ You can see what they look like by going here: https://trace.ncbi.nlm.nih.gov/Tr
 
 ### Big data warning
 
-Start small, each fastq file can be ...(need to fill this in) 
+Start small, the average size of the fastq files in this set is ~ 500 mb. 
+
+### Download fastq quickstart 
+
+```
+conda install -c bioconda sra-tools 
+fasterq-dump SRS3171947
+```
+ 
