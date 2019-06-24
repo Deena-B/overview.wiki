@@ -69,7 +69,13 @@
   - Experience: 
   - I want to:
   - Commitment:
-
+- Mei Eisenbach [LinkedIn](https://www.linkedin.com/in/mei-eisenbach/)
+  - Title: Data Scientist
+  - Experience:
+    - Data Science: 3 years (academic)
+    - Software Engineer: 4 years
+    - I want to: contribute programming skills, apply machine learning techniques to real world data, and learn more about deep learning
+    - Commitment: 20 hours per week
 
 # How to fill in your info
 
