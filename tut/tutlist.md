@@ -23,4 +23,5 @@
 2. Github member privileges and branch protection([mem-priv-branch-protect.md](https://github.com/deepcelllineage/overview/wiki/mem-priv-branch-protect))
 3. Bash snippets ([bash-snippets.md](https://github.com/deepcelllineage/overview/wiki/bash-snippets))
    - useful code for moving files or making lists of files using the command line
+4. SSH Key Generation ([ssh-keygen.md](https://github.com/deepcelllineage/overview/wiki/ssh-keygen))
 

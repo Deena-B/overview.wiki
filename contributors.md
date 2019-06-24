@@ -3,8 +3,8 @@
 
 
 ## Collaborators
-- Devon Lawson [LinkedIn] (https://www.linkedin.com/in/devon-lawson-50645aa2/)
-- Kai Kessenbrock [LinkedIn] (https://www.linkedin.com/in/kai-kessenbrock-26919065/)
+- Devon Lawson [LinkedIn](https://www.linkedin.com/in/devon-lawson-50645aa2/)
+- Kai Kessenbrock [LinkedIn](https://www.linkedin.com/in/kai-kessenbrock-26919065/)
 
 
 ## Maintainers
@@ -74,8 +74,8 @@
   - Experience:
     - Data Science: 3 years (academic)
     - Software Engineer: 4 years
-    - I want to: contribute programming skills, apply machine learning techniques to real world data, and learn more about deep learning
-    - Commitment: 20 hours per week
+  - I want to: contribute programming skills, apply machine learning techniques to real world data, and learn more about deep learning
+  - Commitment: 20 hours per week
 
 # How to fill in your info
 
