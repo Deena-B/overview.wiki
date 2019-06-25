@@ -3,13 +3,13 @@
 
 
 ## Collaborators
-- Devon Lawson [LinkedIn](https://www.linkedin.com/in/devon-lawson-50645aa2/)
+- Devon A Lawson (DAL) [LinkedIn](https://www.linkedin.com/in/devon-lawson-50645aa2/)
 - Kai Kessenbrock [LinkedIn](https://www.linkedin.com/in/kai-kessenbrock-26919065/)
 
 
 ## Maintainers
 
-- Deena Blumenkrantz [LinkedIn](https://www.linkedin.com/in/deena-blumenkrantz/)
+- Deena R Blumenkrantz (DRB) [LinkedIn](https://www.linkedin.com/in/deena-blumenkrantz/)
   - Title: Bioinformatician 
   - Experience: 
     - Bioinformatics (1 month, as of 6/1/2019)
@@ -80,7 +80,7 @@
 # How to fill in your info
 
 **Name and LI link**
-- Please at least write a first name or nicname for us to call you by
+- Please at least share a first name or a nicname (can be your github username)
   - Please add phonetic instructions or 'sounds like' to help everyone pronounce your name correctly
 - We recommend adding your last name 
   - Last names help differentiate people
