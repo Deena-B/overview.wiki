@@ -1,10 +1,9 @@
 
 # Mantras
 
-**Mantras help me overcome fear, stay focused, and keep going**
+Mantras are short phrases that can calm your mind, keep you focused, and help you overcome barriers
 
-1. "Be Brave, Be Bold"
-   - This mantra got me through writing up my PhD thesis
-2. "Don't solve problems you don't have" or "Only solve real problems"
-   - This made me realize I needed to take on a real project and led to the birth of deepcelllineage
+## See the mantras used by DCL contributors by checking out our blogs
+
+Deena Blumenkrantz's [mantra page](https://medium.com/deena-does-data-science/mantras-2cafa49ac0ee?postPublishedType=initial)
 
