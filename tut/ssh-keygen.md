@@ -41,7 +41,9 @@ Use the `less` command to open your public key
 
 `less /path/to/.ssh/id_rsa.pub`
 
-Copy the long key that shows in your terminal
+- Copy the long key that shows in your terminal
+- use `q` to exit `less`
+  - `q` is often used to quit in linux
 
 Paste the key into github
 - Navigate to your github home page (github.com/your-user-name)
