@@ -25,7 +25,7 @@
 2. kheyer
    - [Genomic-ULMFiT](https://github.com/kheyer/Genomic-ULMFiT)
 
-## 2vec papers & code
+## Encoding Genomic Patterns (papers & repos)
 
 1. BioVec, ProtVec, GeneVec
    - Asgari & Mofrad, PlosOne, 2015. "Continuous Distributed Representation of Biological Sequences for Deep Proteomics and Genomics" [paper](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0141287)
@@ -36,6 +36,10 @@
 3. gene2vec
    - Jingcheng Du et al., BMC Genomics, 2019. (Zhongming Zhao & Degui Zhi, U of Texas, Houston) "Gene2vec: distributed representation of genes based on co-expression" [paper](https://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-018-5370-x)
      - [github](https://github.com/jingcheng-du/Gene2vec)
+4. Avocado
+   - [Schreiber](https://homes.cs.washington.edu/~jmschr/) et al., bioRxiv, 2019. "Multi-scale deep tensor factorization learns a latent representation of the human epigenome" [paper](https://www.biorxiv.org/content/10.1101/364976v2)
+     - [github](https://github.com/jmschrei/avocado)
+     - [podcast](https://bioinformatics.chat/avocado)
 
 ## Protein Folding
 
@@ -44,8 +48,12 @@
 
 ## Hierarchical representation models
 
-Poincare Embeddings 
-1. PyTorch implementation of the NIPS-17 paper by facebookresearch "Poincaré Embeddings for Learning Hierarchical Representations" [github](https://github.com/facebookresearch/poincare-embeddings)
+1. Poincare Embeddings: PyTorch implementation of the NIPS-17 paper by facebookresearch "Poincaré Embeddings for Learning Hierarchical Representations" [github](https://github.com/facebookresearch/poincare-embeddings)
+
+
+## Bioinformatics podcasts
+
+1. [Bioinformatics Chat](https://bioinformatics.chat/), produced by [Roman Cheplyaka](https://ro-che.info/) 
 
 
 
