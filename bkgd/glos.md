@@ -22,6 +22,7 @@
 
 1. sergeman
    - [fastai-genomic](https://github.com/sergeman/fastai-genomic)
+     - [phylogenetic tree and distributed genome represenation.ipynb](https://github.com/sergeman/fastai-genomic/blob/master/ipynb/phylogenetic%20tree%20and%20distributed%20genome%20represenation.ipynb)
 2. kheyer
    - [Genomic-ULMFiT](https://github.com/kheyer/Genomic-ULMFiT)
 
