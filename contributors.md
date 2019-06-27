@@ -18,15 +18,15 @@
   - I want to: learn how to manipulate human genomic data with gatk, sklearn, seurat, and other software packages to make insights about relationships between cells from biopsy samples
   - Commitment: 30 hours per week
 - Serge Mankovski [LinkedIn](https://www.linkedin.com/in/smankovski/)
-  - Title:  
-  - Experience: 
-  - I want to:
-  - Commitment:
-- Sasha (Yating) Sheng [LinkedIn](https://www.linkedin.com/in/sasha-sheng-20998435/)
+  - Title: Data Scientist and Applied AI Research Consultant
+  - Experience: 25 years of engineering architecture & leading teams
+  - I want to: make fastai-genomic
+  - Commitment: 30 hours per week
+- Sasha (Yating) Sheng [LinkedIn](https://www.linkedin.com/in/sasha-sheng-20998435/) [blog](http://www.sashasheng.com/)
   - Title: Software Engineer
-  - Experience: 
-  - I want to: 
-  - Commitment:
+  - Experience: 6 years engineering, fastai fellow
+  - I want to: label cell relationships using MCMC heirarchical clustering
+  - Commitment: 4 hours per week
 
 
 ## Contributors
