@@ -34,7 +34,9 @@ Google these terms or read these pages to find out more about methods we should 
 - Beast2
   - https://www.beast2.org/
   - https://www.beast2.org/glossary/
-- 
+
+Download Practice Fasta Files
+- Flu genes are short and there are tons of them. For an example on how to download ~100 fasta files that are ~1,500 nucleotides (nt) long, see our tutorial "[dwnld flu fa](https://github.com/deepcelllineage/overview/wiki/dwnld-flu-fa)"
 
 
 
