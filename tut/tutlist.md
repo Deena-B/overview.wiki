@@ -19,7 +19,7 @@
 
 
 ## Organization
-1. Folder structure ([folder_structure.md](https://github.com/deepcelllineage/overview/wiki/folder_structure))
+1. Directory structure ([dir-struct.md](https://github.com/deepcelllineage/overview/wiki/dir-struct))
 2. Github member privileges and branch protection([mem-priv-branch-protect.md](https://github.com/deepcelllineage/overview/wiki/mem-priv-branch-protect))
 3. Bash snippets ([bash-snippets.md](https://github.com/deepcelllineage/overview/wiki/bash-snippets))
    - useful code for moving files or making lists of files using the command line
