@@ -12,14 +12,13 @@
 
 
 ## Data acquisition
-1. Access data - LaBrock ([accdata_labrock.md](https://github.com/deepcelllineage/overview/wiki/accdata_labrock))
+1. Access data - LaBrock ([accdata-labrock.md](https://github.com/deepcelllineage/overview/wiki/accdata-labrock))
 2. Download flu fasta files ([dwnld-flu-fa.md](https://github.com/deepcelllineage/overview/wiki/dwnld-flu-fa))
 
 
 ## GATK
-1. Install gatk ([install_gatk.md](https://github.com/deepcelllineage/overview/wiki/install_gatk))
-2. fastq to vcf ([fastq2vcf.md](https://github.com/deepcelllineage/overview/wiki/fastq2vcf))
-3. vcf to fasta ([vcf2fasta.md](https://github.com/deepcelllineage/overview/wiki/vcf2fasta))
+1. Install gatk ([install-gatk.md](https://github.com/deepcelllineage/overview/wiki/install-gatk))
+2. vcf to fasta with FARM ([vcf2fasta.md](https://github.com/deepcelllineage/overview/wiki/vcf2fasta))
 
 
 ## Machine Learning
