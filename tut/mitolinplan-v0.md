@@ -20,7 +20,7 @@ Data pre-processing takes us from fastq files to aligned and annotated bam/sam f
 
 For more details, see gatk Best Practices: [Data pre-processing for variant discovery](https://software.broadinstitute.org/gatk/best-practices/workflow?id=11165)
 
-1. Make uBAM (I don’t see how to do this yet)
+1. Make uBAM ([FastqToSam](https://broadinstitute.github.io/picard/command-line-overview.html#FastqToSam))
 2. Align fastq to reference ([bwa](http://bio-bwa.sourceforge.net/) mem)
 3. Merge alignment with uBAM ([MergeBamAlignment](https://software.broadinstitute.org/gatk/documentation/tooldocs/current/picard_sam_MergeBamAlignment.php))
 4. Mark duplicates & sort ([MarkDuplicatesSpark](https://software.broadinstitute.org/gatk/documentation/tooldocs/current/org_broadinstitute_hellbender_tools_spark_transforms_markduplicates_MarkDuplicatesSpark.php))
