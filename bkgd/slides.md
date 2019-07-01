@@ -9,7 +9,7 @@
 
 ## AI
 
-1. (Link to Serge's Big Picture slides)
+1. [Serge's Big Picture slides re AI (ML & DL)](https://docs.google.com/presentation/d/1COQEg-70DGdd_ebueQZL_EwCOBHTFGnbtRMiJfl2SUI/edit?usp=sharing)
 
 
 
