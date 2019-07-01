@@ -17,11 +17,11 @@ Note that the docs are for gatk3, but FARM has been piped to gatk4
 
 Need to build the environment? See [install_gatk.md](https://github.com/deepcelllineage/overview/wiki/install_gatk)
 
-Navigate to my cloned gatk repo
+Navigate to your cloned gatk repo
 
 `cd Documents/work/lawson_lab/gatk/`
 
-Activate my environment (which has R in it, but nothing else)
+Activate your environment (which has R in it, but nothing else)
 - I don't know if this is necessary
 
 `conda activate gatk`

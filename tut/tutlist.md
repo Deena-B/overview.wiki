@@ -1,6 +1,14 @@
 
-
 # List of Tutorials
+
+
+## Plans
+1. Mitolin plan - version 0 ([mitolinplan-v0.md](https://github.com/deepcelllineage/overview/wiki/mitolinplan-v0))
+
+
+## Organization
+1. Directory structure ([dir-struct.md](https://github.com/deepcelllineage/overview/wiki/dir-struct))
+2. Github member privileges and branch protection([mem-priv-branch-protect.md](https://github.com/deepcelllineage/overview/wiki/mem-priv-branch-protect))
 
 
 ## Data acquisition
@@ -18,10 +26,7 @@
 1. Determine cell lineage relationships w/ machine learning ([ml.md](https://github.com/deepcelllineage/overview/wiki/ml))
 
 
-## Organization
-1. Directory structure ([dir-struct.md](https://github.com/deepcelllineage/overview/wiki/dir-struct))
-2. Github member privileges and branch protection([mem-priv-branch-protect.md](https://github.com/deepcelllineage/overview/wiki/mem-priv-branch-protect))
-3. Bash snippets ([bash-snippets.md](https://github.com/deepcelllineage/overview/wiki/bash-snippets))
+## Operations
+1. Bash snippets ([bash-snippets.md](https://github.com/deepcelllineage/overview/wiki/bash-snippets))
    - useful code for moving files or making lists of files using the command line
-4. SSH Key Generation ([ssh-keygen.md](https://github.com/deepcelllineage/overview/wiki/ssh-keygen))
-
+2. SSH Key Generation ([ssh-keygen.md](https://github.com/deepcelllineage/overview/wiki/ssh-keygen))
