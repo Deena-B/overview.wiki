@@ -5,11 +5,12 @@ We're glad you found us.
 ## The DeepCellLineage (DCL) overview wiki includes
 
 1. Tutorials
-   - Step-by-step instructions on how to do things that others in the DCL group have done, e.g.: 
-     - Wet up a gatk environment
-     - Obtain & process data
-   - Folder that holds tutorials (tut/)
-   - List of all tutorials ([tutlist.md](https://github.com/deepcelllineage/overview/wiki/tutlist)) 
+   - Overall plans and step-by-step instructions on how to do things that others in the DCL group have done, e.g.: 
+     - Repo-specific plans, e.g mitolin plan 
+     - How to set up a gatk environment on your laptop
+     - How to obtain & process data
+   - Folder that holds tutorials & list (tut/)
+     - List of all tutorials ([tutlist.md](https://github.com/deepcelllineage/overview/wiki/tutlist)) 
 
 2. Background
    - Information that is relevant to the project e.g.:
