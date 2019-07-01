@@ -76,7 +76,7 @@
     - Software Engineer: 4 years
   - I want to: contribute programming skills, apply machine learning techniques to real world data, and learn more about deep learning
   - Commitment: 20 hours per week
-
+- Jordan Wilheim [LinkedIn](https://www.linkedin.com/in/jordan-wilheim/)
 # How to fill in your info
 
 **Name and LI link**
