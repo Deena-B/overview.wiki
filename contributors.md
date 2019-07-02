@@ -77,6 +77,11 @@
   - I want to: contribute programming skills, apply machine learning techniques to real world data, and learn more about deep learning
   - Commitment: 20 hours per week
 - Jordan Wilheim [LinkedIn](https://www.linkedin.com/in/jordan-wilheim/)
+- Seshuram Sundaramoorthy [Linkedin](https://www.linkedin.com/in/seshuram-sundaramoorthy/)
+  - Title: Data Scientist
+  - Experience: 2 years (academic)
+  - I want to: Learn about bioinformatics
+  - Commitment: 10 hours per week
 # How to fill in your info
 
 **Name and LI link**
