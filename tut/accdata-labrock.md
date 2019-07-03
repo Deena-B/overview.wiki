@@ -32,6 +32,20 @@ In the paper "Profiling human breast epithelial cells using single cell RNA sequ
 
 Data from [Umbrella BioProject Accession Number PRJNA450409 and ID 450372](https://www.ncbi.nlm.nih.gov/bioproject/450372) for individuals 1, 2, & 3.
 
+- Click on the number next to "SRA Experiments" & you will see the following:
+
+GSM3096956: L4_I1_LUM_H12; Homo sapiens; RNA-Seq
+1 ILLUMINA (Illumina HiSeq 2500) run: 1.9M spots, 371.8M bases, 198.6Mb downloads
+Accession: SRX3941239
+
+- GSM3096956 is one cell from individual 1
+- there are 1.9M spots, a spot is a read
+- a read is 100 nucleotides long 
+- our sequencing has paired end reads, so there is a read1 and read2
+- use the SRX... number in fastq-dump (see below)
+
+
+
 The data from these three individuals have their own SubProject BioProject Accession Numbers, see table below.
 
 | SubProject BioProject accession # | SubProject Title                                                             |
@@ -74,8 +88,18 @@ Start small, the average size of the fastq files in this set is ~ 500 mb.
 
 ### Download fastq quickstart 
 
+Install
 ```
 conda install -c bioconda sra-tools 
-fasterq-dump SRS3171947
 ```
+
+Print 5 reads from one cell
+```
+fastq-dump -X 5 -Z SRX3941239
+```
+
+-X upper limit of spots
+-Z stdout (spit out to terminal)
+--split-files splits the reads into read1 and read2 
+-I labels reads as 1.1 and 1.2
  
