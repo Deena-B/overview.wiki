@@ -27,6 +27,8 @@
   - Experience: 6 years engineering, fastai fellow
   - I want to: label cell relationships using MCMC heirarchical clustering
   - Commitment: 4 hours per week
+- Fred Monroe [WAMRI Profile](https://wamri.ai/)
+  - A machine learning researcher, serial entrepreneur, software developer, trader and investor with over twenty five years of experience working at the forefront of technology.
 
 
 ## Contributors
@@ -39,8 +41,6 @@
   - PhD Student Kessenbrock Lab
 - Ryan Davis [LinkedIn](https://www.linkedin.com/in/ryan-davis-1b5629106/)
   - PhD Student in the Lawson Lab
-- Fred Monroe, [WAMRI Profile](https://wamri.ai/)
-  - A machine learning researcher, serial entrepreneur, software developer, trader and investor with over twenty five years of experience working at the forefront of technology.
 - Molly Beavers [LinkedIn](https://www.linkedin.com/in/molly-beavers-651025118/)
   - Title: Software Engineer
   - Experience: 
