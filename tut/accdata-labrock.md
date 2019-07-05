@@ -98,8 +98,8 @@ Print 5 reads from one cell
 fastq-dump -X 5 -Z SRX3941239
 ```
 
--X upper limit of spots
--Z stdout (spit out to terminal)
---split-files splits the reads into read1 and read2 
--I labels reads as 1.1 and 1.2
+- -X upper limit of spots
+- -Z stdout (spit out to terminal)
+- --split-files splits the reads into read1 and read2 
+- -I labels reads as 1.1 and 1.2
  
