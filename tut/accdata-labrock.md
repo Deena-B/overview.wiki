@@ -95,7 +95,7 @@ conda install -c bioconda sra-tools
 
 Print 5 reads from one cell
 ```
-fastq-dump -X 5 -Z SRX3941239
+fastq-dump -X 1 -Z --split-files -I SRX3941239
 ```
 
 - -X upper limit of spots
