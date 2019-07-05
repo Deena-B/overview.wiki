@@ -34,7 +34,7 @@ generates a table
 For an example script, see "A gatk3 pipeline (fastq2vcf)", in the "Examples" section below
 
 
-## 2. Somatic SNVs + Indels
+## 2. Somatic SNVs + Indels (variant calling - mitochondria options)
 
 Somatic short variant discovery takes us from the aligned and annotated bam/sam files generated in pre-processing to variant call files (.vcf). 
 
