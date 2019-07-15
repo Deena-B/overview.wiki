@@ -56,6 +56,7 @@
 
 1. [Bioinformatics Chat](https://bioinformatics.chat/), produced by [Roman Cheplyaka](https://ro-che.info/) 
 
-
+## Glossary of Bioinformatics Terms
+1. [BLAST Glossary](https://www.ncbi.nlm.nih.gov/books/NBK62051/)
 
 
