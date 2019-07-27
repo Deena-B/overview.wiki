@@ -15,16 +15,26 @@
 
 ## Mitochondrial Lineage papers
 
-1. Xu et al., eLife, 2019. ([Howard Chang Lab](https://changlab.stanford.edu/), Stanford) "Single-cell lineage tracing by endogenous mutations enriched in transposase accessible mitochondrial DNA." [paper](https://elifesciences.org/articles/45105)
-2. Ludwig et al., Cell, 2019. ([Vijay Sankaran Lab](https://www.bloodgenes.org/) & [Aviv Regev Lab](https://www.broadinstitute.org/regev-lab), Broad Institute) "Lineage Tracing in Humans Enabled by Mitochondrial Mutations and Single-Cell Genomics." [paper](https://sci-hub.tw/10.1016/j.cell.2019.01.022) 
+1. Xu et al., eLife, 2019. ([Howard Chang Lab](https://changlab.stanford.edu/), Stanford) "Single-cell lineage tracing by endogenous mutations enriched in transposase accessible mitochondrial DNA." [paper](https://elifesciences.org/articles/45105), [github repo](https://github.com/ChangLab/ATAC_mito_sc)
+2. Ludwig et al., Cell, 2019. ([Vijay Sankaran Lab](https://www.bloodgenes.org/) & [Aviv Regev Lab](https://www.broadinstitute.org/regev-lab), Broad Institute) "Lineage Tracing in Humans Enabled by Mitochondrial Mutations and Single-Cell Genomics." [paper](https://sci-hub.tw/10.1016/j.cell.2019.01.022), [github repo](https://github.com/sankaranlab/mito-genotyping)
 
-## Relevant repos of DCL contributors & friends
+## Repos of DCL contributors, friends, & tangentially associated people or groups
 
 1. sergeman
    - [fastai-genomic](https://github.com/sergeman/fastai-genomic)
      - [phylogenetic tree and distributed genome represenation.ipynb](https://github.com/sergeman/fastai-genomic/blob/master/ipynb/phylogenetic%20tree%20and%20distributed%20genome%20represenation.ipynb)
-2. kheyer
+2. KHeyer
    - [Genomic-ULMFiT](https://github.com/kheyer/Genomic-ULMFiT)
+3. Chan-Zucherberg Initiative Human Cell Atlas
+   - [Repos](https://github.com/czi-hca-comp-tools)
+
+
+## Single Cell repos
+
+1. SeanDavi
+   - A list of software packages and data resources for single-cell analysis: [awesome-single-cell](https://github.com/seandavi/awesome-single-cell)
+   - [AtacSeqWorkshop](https://github.com/seandavi/AtacSeqWorkshop)
+
 
 ## Encoding Genomic Patterns (papers & repos)
 
@@ -56,7 +66,8 @@
 
 1. [Bioinformatics Chat](https://bioinformatics.chat/), produced by [Roman Cheplyaka](https://ro-che.info/) 
 
-## Glossary of Bioinformatics Terms
+## Bioinformatics Terms
+
 1. [BLAST Glossary](https://www.ncbi.nlm.nih.gov/books/NBK62051/)
 
 
